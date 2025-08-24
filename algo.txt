@@ -1,0 +1,31 @@
+algorithm: Analysephrase
+variables:
+     longueur,mot,voyelles:entier
+     car:caractere
+debut
+// initialisation des variables 
+       longueur<-0
+       mot<-0
+       voyelles<-0
+       lire(car)
+
+//instruction Tant que Pour determiner la longueur de la phrase
+Tant que (car ! '.') Faire
+     longueur:=longueur+1
+     //determination du nombre de mots
+     Si (car == ' ') Alors
+        mots:mots+1
+        
+     Finsi
+     // determination dunombre de voyelles
+     Si (car == 'a' ou car == 'e', car == 'u',ou car = 'o',ou car =='i') Alors
+
+        voyelles:=voyelles+1
+
+     Finsi
+Finfaire     
+lire("la longueur de la phrase est :",longueur)
+lire("le nombre de mots est :", mots)
+lire("le nombre de voyelles est "voyelles)
+
+Fin
